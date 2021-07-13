@@ -16,8 +16,8 @@ config-version: 1
 ```
 ## Settings
 ```yaml
-
   itemStuckSleepTicks: 1
+ // Controls how often a dropped item checks rather it's stuck inside a block (their most expansive operation). Higher values like 15 can be safely used and greatly improves dropped item performance if your server has thousands of them (from big farms/TNT/farming players etc).
 
   log-player-login-location: true
 // Should the login location of players be logged on join?
@@ -32,9 +32,7 @@ config-version: 1
 ## Checks
 ```yaml
   flight: true
-//
-
+// Change to false to disable this check
   vehicle-flight: true
-//
-
+// Change to false to disable this check
 ```
