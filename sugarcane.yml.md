@@ -27,9 +27,10 @@ config-version: 1
 
   fix-protocollib: true
 // Fixes some issues with ProtocolLib by preloading ProtocolLib's EnumWrappers.
+```
 
 ## Checks
-
+```yaml
   flight: true
 //
 
