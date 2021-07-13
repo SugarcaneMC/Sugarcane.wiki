@@ -16,7 +16,6 @@ config-version: 1
 ```
 ## Settings
 ```yaml
-settings:
 
   itemStuckSleepTicks: 1
 
@@ -29,7 +28,7 @@ settings:
   fix-protocollib: true
 // Fixes some issues with ProtocolLib by preloading ProtocolLib's EnumWrappers.
 
-checks:
+## Checks
 
   flight: true
 //
