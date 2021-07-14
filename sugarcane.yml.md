@@ -26,7 +26,7 @@ config-version: 1
 # Checks if entities are stuck on a wall and should take damage
 
   fix-protocollib: true
-# Fixes some issues with ProtocolLib causing rare NPE’s by preloading it’s EnumWrappers.
+# Fixes ProtocolLib causing rare NPE’s and some memory leaks by preloading it’s EnumWrappers.
 ```
 
 ## Checks
